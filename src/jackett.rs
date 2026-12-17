@@ -161,8 +161,7 @@ impl Jackett {
 
     /// Set the password lemonfiber minted on Jackett's web interface.
     async fn set_password(&self) -> Result<(), Failure> {
-        let body = serde_json::to_string(&self.held()?)
-            .map_err(|_| refused("the password could not be written"))?;
+        let body = serde_json::Value::String(self.held()?).to_string();
         let answer = self
             .sent(
                 Method::Post,
