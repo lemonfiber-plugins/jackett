@@ -34,6 +34,7 @@ reaches     = "the trackers you add to it"
 asks_for    = "Searches each tracker you add to it, signing in with the account you gave it there."
 config_path = "/config"
 user_mode   = "puid-env"
+native      = "torznab"
 
 [[service]]
 id          = "jackett-adapter"
