@@ -1,0 +1,13 @@
+# What this repository implements, one row per requirement (OPS-R74).
+#
+# `done` means the requirement is met in full by what is here, `partial` that this
+# repository holds its part and the rest lives elsewhere, `open` that nothing here
+# meets it yet. The release gate and the no-stubs gate read this file; a pull
+# request that changes whether a requirement is met changes its row.
+#
+# The contract `indexer.source@1` is the core's (ARCH-R910); this adapter fills it in
+# front of Jackett, the substitute that proves it (F14-R31).
+
+requirement = [
+  { id = "ARCH-R910", state = "partial", evidence = ["src/adapter.rs", "src/jackett.rs", "src/jackett/caps.rs", "src/adapter/tests.rs::it_speaks_the_source_contract_and_names_the_release_its_recordings_were_taken_from", "src/jackett/tests.rs::it_names_itself_and_the_release_jackett_answers_once_signed_in", "src/jackett/tests.rs::the_torznab_api_of_every_indexer_jackett_holds_is_handed_on_with_its_key", "src/jackett/tests.rs::a_jackett_holding_no_indexer_hands_on_nothing_and_says_why"] },
+]

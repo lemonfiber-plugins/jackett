@@ -1,34 +1,22 @@
 {
-  "lemonfiber": "0.16.0",
+  "lemonfiber": "2bf59ab1cb6d89328a5e37cfe541efa4ae039e3b",
   "against": "recordings",
   "proofs": [
     {
-      "id": "kavita.serves",
+      "id": "jackett.up",
       "kind": "proof",
       "outcome": "passed",
       "detail": ""
     },
     {
-      "id": "kavita.status-is-not-an-answer",
+      "id": "jackett.guarded",
       "kind": "proof",
       "outcome": "passed",
       "detail": ""
     },
     {
-      "id": "media.serve/guarded",
-      "kind": "probe",
-      "outcome": "passed",
-      "detail": ""
-    },
-    {
-      "id": "media.serve/catalogue",
-      "kind": "probe",
-      "outcome": "passed",
-      "detail": ""
-    },
-    {
-      "id": "kavita:settings-guarded",
-      "kind": "check",
+      "id": "jackett.keyed",
+      "kind": "proof",
       "outcome": "passed",
       "detail": ""
     }

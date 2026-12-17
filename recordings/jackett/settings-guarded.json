@@ -1,0 +1,6 @@
+{
+  "recorded_from": "lscr.io/linuxserver/jackett@sha256:3f5e99c63c09637e0eec16e2abbb604c342c82cc07ff2eb1a08b23b8433e3432",
+  "note": "Jackett at the pinned digest, started fresh, asked for its settings by a caller presenting no sign-in cookie: it answers 401, and the settings holding its key stay unread.",
+  "request": {"method": "GET", "path": "/api/v2.0/server/config"},
+  "response": {"status": 401}
+}
