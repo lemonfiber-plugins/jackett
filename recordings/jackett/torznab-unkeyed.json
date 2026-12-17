@@ -1,0 +1,10 @@
+{
+  "recorded_from": "lscr.io/linuxserver/jackett@sha256:3f5e99c63c09637e0eec16e2abbb604c342c82cc07ff2eb1a08b23b8433e3432",
+  "note": "Jackett at the pinned digest, started fresh, asked for the capabilities of its aggregate Torznab API with a key that is not its own: it answers 200 carrying Torznab's error 100, Invalid API Key, and nothing of its indexers.",
+  "request": {"method": "GET", "path": "/api/v2.0/indexers/all/results/torznab/api?t=caps&apikey=lemonfiber-presents-no-key"},
+  "response": {
+    "status": 200,
+    "headers": {"content-type": "application/xml"},
+    "body_starts_with": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<error code=\"100\" description=\"Invalid API Key\" />"
+  }
+}
