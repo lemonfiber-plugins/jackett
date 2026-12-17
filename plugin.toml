@@ -35,6 +35,28 @@ asks_for    = "Searches each tracker you add to it, signing in with the account 
 config_path = "/config"
 user_mode   = "puid-env"
 
+[[service]]
+id          = "jackett-adapter"
+name        = "Jackett adapter"
+image       = "ghcr.io/lemonfiber-plugins/jackett"
+digest      = "sha256:71e285f667856612c81f8ea8b435b85474db91b5438288cb2d23d8ce24d85678"
+tag         = "main-f4e79af94924"
+criticality = "enhancing"
+reaches     = ""
+asks_for    = "Nothing beyond this machine. It answers lemonfiber's indexer.source contract in front of Jackett, beside it: it puts Jackett's web interface behind the password lemonfiber minted, and reads Jackett's key, release and Torznab capabilities signed in with it."
+config_path = "/config"
+listens     = 8080
+speaks      = ["indexer.source@1"]
+provides    = ["indexer.source"]
+fronts      = "jackett"
+upstream    = { password = { secret = "admin-password" } }
+
+[[secret]]
+id     = "admin-password"
+of     = "jackett"
+minted = "password"
+why    = "The password on Jackett's web interface, which the adapter sets where Jackett holds none and signs in with"
+
 [[wiring]]
 service         = "jackett"
 dashboard_group = "Automation"

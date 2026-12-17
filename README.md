@@ -18,7 +18,8 @@ adapter sets that password to the one lemonfiber minted where Jackett holds none
 signs in with it to read Jackett's key and release. The Torznab API it hands on is the
 one Jackett serves for every indexer it holds at once, with each category those
 indexers serve. You add trackers in Jackett's own web interface, signing in with the
-password lemonfiber shows you; until Jackett holds one, nothing is handed on.
+password `lemonfiber credentials --reveal` prints for it; until Jackett holds one,
+nothing is handed on.
 
 ## What is here
 
@@ -28,6 +29,7 @@ password lemonfiber shows you; until Jackett holds one, nothing is handed on.
 | `Cargo.toml`, `src/` | The adapter, built on `lemonfiber-adapter-kit` |
 | `Dockerfile` | The adapter's image |
 | `recordings/` | What the pinned Jackett answered each proof |
+| `conformance/` | What the adapter answered each case of `indexer.source@1`, in front of the pinned Jackett |
 | `targets.toml` | The lemonfiber its checks run against, and the core the adapter is built on |
 | `proofs.json` | What those checks said, committed |
 | `status.toml` | The requirements this repository holds |
