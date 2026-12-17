@@ -10,11 +10,11 @@ use super::{encoded, Jackett, NO_INDEXER, PASSWORD as TAKES_PASSWORD, SETTINGS, 
 
 const KEY: &str = "abcdefghijklmnopqrstuvwxyz012345";
 
-fn settings(password: &str, version: &str, key: &str) -> Answer {
+fn settings(hashed: &str, version: &str, key: &str) -> Answer {
     Answer::reply(
         200,
         format!(
-            r#"{{"notices":[],"port":9117,"external":true,"api_key":"{key}","password":"{password}","app_version":"{version}","can_run_netcore":false}}"#
+            r#"{{"notices":[],"port":9117,"external":true,"api_key":"{key}","password":"{hashed}","app_version":"{version}","can_run_netcore":false}}"#
         ),
     )
 }
