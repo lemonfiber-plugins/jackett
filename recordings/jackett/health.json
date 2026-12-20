@@ -1,5 +1,5 @@
 {
-  "recorded_from": "lscr.io/linuxserver/jackett@sha256:3f5e99c63c09637e0eec16e2abbb604c342c82cc07ff2eb1a08b23b8433e3432",
+  "recorded_from": "lscr.io/linuxserver/jackett@sha256:89f06e6344a145ce906bfd9e60de3731df99572c6da09d72421558a8f5a0ff21",
   "note": "Jackett at the pinned digest, started fresh with an empty configuration directory, answering its own health path to a caller presenting nothing: its status says OK in its own words.",
   "request": {"method": "GET", "path": "/health"},
   "response": {
