@@ -1,10 +1,10 @@
 {
-  "recorded_from": "lscr.io/linuxserver/jackett@sha256:3f5e99c63c09637e0eec16e2abbb604c342c82cc07ff2eb1a08b23b8433e3432",
+  "recorded_from": "lscr.io/linuxserver/jackett@sha256:89f06e6344a145ce906bfd9e60de3731df99572c6da09d72421558a8f5a0ff21",
   "note": "Jackett at the pinned digest, started fresh: the adapter sets the minted password on Jackett's web interface, signs in with it, and answers the release Jackett names behind it.",
   "request": {"method": "POST", "path": "/lemonfiber/indexer.source/v1/identity", "accept": "application/json"},
   "response": {
     "status": 200,
     "headers": {"content-type": "application/json"},
-    "json": {"name": "Jackett", "version": "v0.25.188"}
+    "json": {"name": "Jackett", "version": "v0.25.225"}
   }
 }
