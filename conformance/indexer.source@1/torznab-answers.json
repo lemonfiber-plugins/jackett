@@ -1,10 +1,10 @@
 {
   "recorded_from": "lscr.io/linuxserver/jackett@sha256:89f06e6344a145ce906bfd9e60de3731df99572c6da09d72421558a8f5a0ff21",
-  "note": "Jackett at the pinned digest, started fresh, holds no indexer: the adapter signs in with the minted password, finds no indexer configured, and refuses with that reason in place of handing on an API that serves no category.",
+  "note": "Jackett at the pinned digest, started fresh, holds no indexer: the adapter signs in with the minted password, finds no indexer configured, and answers unsupported with that reason in place of handing on an API that serves no category.",
   "request": {"method": "POST", "path": "/lemonfiber/indexer.source/v1/torznab", "accept": "application/json"},
   "response": {
     "status": 500,
     "headers": {"content-type": "application/problem+json"},
-    "json": {"detail": "Jackett holds no indexer, so its Torznab API serves no category until one is added in Jackett", "type": "refused"}
+    "json": {"detail": "Jackett holds no indexer, so its Torznab API serves no category until one is added in Jackett", "type": "unsupported"}
   }
 }
