@@ -27,8 +27,9 @@ commit on `main` and from the train's tag.
   indexer Jackett holds at once, with Jackett's own key. Its categories are the ones
   Jackett's capabilities name, subcategories with their parents.
 - **A Jackett holding no indexer hands on nothing.** Its aggregate then serves no
-  category, and the adapter refuses saying so rather than handing on an API that finds
-  nothing.
+  category, and the adapter answers `unsupported` saying so rather than handing on an API
+  that finds nothing. That is how a new Jackett stands, so a seed reports it and does not
+  fail (`ARCH-R910`).
 - **Every service declares `reaches` and `asks_for`** (`ARCH-R270`).
 - **No Python here.** The reader is spec's `first-party-plugin` workflow's.
 - **No `unwrap`, `expect`, `panic` or indexing** outside tests. The lints in

@@ -245,7 +245,10 @@ impl Sourcing for Jackett {
         }
         let categories = caps::categories(&answer.body).map_err(|why| refused(&why))?;
         if categories.is_empty() {
-            return Err(refused(NO_INDEXER));
+            return Err(Failure::Unsupported {
+                service: SERVICE.to_owned(),
+                detail: NO_INDEXER.to_owned(),
+            });
         }
         Ok(TorznabApi {
             url: format!("{}{TORZNAB}", self.at),
