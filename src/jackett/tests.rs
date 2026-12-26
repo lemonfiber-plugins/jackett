@@ -196,7 +196,10 @@ async fn a_jackett_holding_no_indexer_hands_on_nothing_and_says_why() {
         (Method::Get, SETTINGS, vec![guarded()]),
         caps(Answer::served(200, "application/rss+xml", HOLDING_NONE)),
     ]);
-    assert_eq!(detail(jackett(fake).torznab().await), NO_INDEXER);
+    assert!(matches!(
+        jackett(fake).torznab().await,
+        Err(Failure::Unsupported { detail, .. }) if detail == NO_INDEXER
+    ));
 }
 
 #[tokio::test]
