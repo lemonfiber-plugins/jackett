@@ -248,6 +248,7 @@ impl Sourcing for Jackett {
             return Err(Failure::Unsupported {
                 service: SERVICE.to_owned(),
                 detail: NO_INDEXER.to_owned(),
+                behind: None,
             });
         }
         Ok(TorznabApi {
